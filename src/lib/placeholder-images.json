@@ -1,3 +1,40 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "Dairy",
+      "description": "A glass of milk and a piece of cheese",
+      "imageUrl": "https://images.unsplash.com/photo-1621458472871-d8b6a409aba1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxkYWlyeSUyMHByb2R1Y3R8ZW58MHx8fHwxNzU4ODc4MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "dairy product"
+    },
+    {
+      "id": "Meat",
+      "description": "Raw steaks on a cutting board",
+      "imageUrl": "https://images.unsplash.com/photo-1690983321750-ad6f6d59a84b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxyYXclMjBtZWF0fGVufDB8fHx8MTc1ODg3MjM2M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "raw meat"
+    },
+    {
+      "id": "Fruit",
+      "description": "A bowl of assorted fruits",
+      "imageUrl": "https://images.unsplash.com/photo-1600850055823-46bb9665fa2b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZnJ1aXQlMjBib3dsfGVufDB8fHx8MTc1ODg3ODMwNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fruit bowl"
+    },
+    {
+      "id": "Vegetable",
+      "description": "A variety of fresh vegetables",
+      "imageUrl": "https://images.unsplash.com/photo-1610348725531-843dff563e2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxmcmVzaCUyMHZlZ2V0YWJsZXN8ZW58MHx8fHwxNzU4ODMwMzkxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fresh vegetables"
+    },
+    {
+      "id": "Pantry",
+      "description": "Pantry staples like pasta, flour, and canned goods",
+      "imageUrl": "https://images.unsplash.com/photo-1740319296224-68525281d0bc?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxwYW50cnklMjBzdGFwbGVzfGVufDB8fHx8MTc1ODgwNzc1OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pantry staples"
+    },
+    {
+      "id": "Other",
+      "description": "A generic food package",
+      "imageUrl": "https://images.unsplash.com/photo-1597093218691-3a79ee96e3fb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmb29kJTIwcGFja2FnZXxlbnwwfHx8fDE3NTg4MjM4MzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "food package"
+    }
+  ]
 }
